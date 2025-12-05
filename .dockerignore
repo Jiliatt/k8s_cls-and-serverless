@@ -1,0 +1,6 @@
+modules/
+.terraform/
+terraform.tfvars
+*.tf
+.git
+.gitignore

@@ -1,0 +1,20 @@
+replicaCount: 2
+image:
+  repository: nginx
+  tag: "stable"
+service:
+  type: LoadBalancer
+  port: 80
+
+
+extraVolumes:
+  - name: site-content
+    configMap:
+      name: my-site
+
+
+extraVolumeMounts:
+  - name: site-content
+    mountPath: /usr/share/nginx/html
+    readOnly: true
+

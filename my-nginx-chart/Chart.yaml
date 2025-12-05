@@ -1,0 +1,5 @@
+apiVersion: v2
+name: my-nginx
+description: Custom nginx with site
+version: 0.1.0
+appVersion: "1.25"
